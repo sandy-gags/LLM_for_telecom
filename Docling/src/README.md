@@ -14,7 +14,7 @@ A professional RAG (Retrieval-Augmented Generation) system designed for technica
 | TOP_K | 12 | 20 | More candidates before reranking |
 | RERANK_TOP_K | 8 | 12 | Better final selection |
 
-## ✨ Features
+## Features
 
 ### Before Indexing (Document Cleaning)
 1. **Version Selection**: Automatically keeps only the newest version per document family
